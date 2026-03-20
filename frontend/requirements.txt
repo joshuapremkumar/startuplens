@@ -1,0 +1,6 @@
+# StartupLens Frontend — Python dependencies
+# Tested with Python 3.11+
+
+streamlit==1.41.1
+requests==2.32.3
+python-dotenv==1.0.1

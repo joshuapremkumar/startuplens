@@ -1,0 +1,33 @@
+# StartupLens Backend — Python dependencies
+# Tested with Python 3.11+
+
+# ── Web Framework ─────────────────────────────────────────────────────────────
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12
+
+# ── Settings & Config ─────────────────────────────────────────────────────────
+pydantic==2.10.3
+pydantic-settings==2.6.1
+python-dotenv==1.0.1
+
+# ── Rate Limiting ─────────────────────────────────────────────────────────────
+slowapi==0.1.9
+
+# ── AI / LLM ─────────────────────────────────────────────────────────────────
+openai==1.58.1
+anthropic==0.40.0
+
+# ── Research / Web Search ────────────────────────────────────────────────────
+tavily-python==0.5.0
+
+# ── HTTP Client ──────────────────────────────────────────────────────────────
+httpx==0.28.1
+aiohttp==3.11.11
+
+# ── Cryptography (Bitcoin anchor hashing) ────────────────────────────────────
+# hashlib is stdlib — no extra dep needed for SHA-256
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest==8.3.4
+pytest-asyncio==0.24.0
